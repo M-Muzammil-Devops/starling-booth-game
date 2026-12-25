@@ -28,6 +28,29 @@ npm run build
 npm run preview
 ```
 
+## Run with Docker
+
+You need Docker Desktop. On Windows, use Docker Desktop with WSL.
+
+Build and start the game:
+
+```bash
+docker compose up -d --build
+```
+
+Then open:
+
+- Game: http://localhost:8080
+- Booth mode: http://localhost:8080/?booth=1
+- Leaderboard: http://localhost:8080/display.html
+- Staff tools: http://localhost:8080/?staff=1
+
+Stop the game:
+
+```bash
+docker compose down
+```
+
 ## How to play
 
 - Tap or click a bright cyan signal before its ring runs out.
